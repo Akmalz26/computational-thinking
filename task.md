@@ -1,0 +1,43 @@
+# Task Tracker - CT Learning Recommendation System (CT-LRS)
+
+- `[ ]` **Phase 1: Project Setup**
+  - `[ ]` Install Composer packages (laravel/breeze, barryvdh/laravel-dompdf, maatwebsite/excel)
+  - `[ ]` Configure `.env` (MySQL connection, Python path, APP_NAME)
+  - `[ ]` Install npm packages (bootstrap, admin-lte, chart.js, datatables.net, etc.)
+  - `[ ]` Configure Vite/Vite assets
+  - `[ ]` Add `config/ml.php`
+- `[ ]` **Phase 2: Database & Authentication**
+  - `[ ]` Create and edit migrations (users, students, ct_scores, classifications, strategies, recommendations, model_evaluations, datasets)
+  - `[ ]` Create models (User, Student, CtScore, Classification, Strategy, Recommendation, ModelEvaluation, Dataset)
+  - `[ ]` Create seeders (RoleSeeder, StrategySeeder, DatabaseSeeder)
+  - `[ ]` Install/setup Breeze auth and adapt to role-based system (AdminLTE style, login by username)
+  - `[ ]` RoleMiddleware and registration routing
+- `[ ]` **Phase 3: Machine Learning Module**
+  - `[ ]` Setup Python requirements and virtualenv/environment
+  - `[ ]` Locate or create dataset `Dataset_CT_SMK_50_35_15.csv`
+  - `[ ]` Create `train_model.py`
+  - `[ ]` Create `predict.py`
+  - `[ ]` Create `evaluate.py`
+  - `[ ]` Create `MachineLearningService.php` and test execution
+- `[ ]` **Phase 4: Repositories and Services**
+  - `[ ]` Build contracts and Eloquent repositories
+  - `[ ]` Build Services (Student, Score, Classification, Recommendation, Dataset, Report, Dashboard)
+  - `[ ]` Build Form Requests & Policies
+  - `[ ]` Build Controllers
+- `[ ]` **Phase 5: Routing**
+  - `[ ]` Configure `routes/web.php` and `routes/console.php`
+- `[ ]` **Phase 6: AdminLTE Blade Frontend**
+  - `[ ]` Layout views (app, guest)
+  - `[ ]` Auth views (login)
+  - `[ ]` Student CRUD views
+  - `[ ]` CT Input/Score views
+  - `[ ]` Classification and recommendation views
+  - `[ ]` Evaluation view (confusion matrix heatmap with Chart.js)
+  - `[ ]` Import Dataset view
+  - `[ ]` Dashboards (Admin, Teacher, Student)
+- `[ ]` **Phase 7: Exports (PDF & Excel)**
+  - `[ ]` Setup Excel Export format
+  - `[ ]` Setup DomPDF template and print options
+- `[ ]` **Phase 8: Testing & Deployment**
+  - `[ ]` Run test cases and verify ML integration
+  - `[ ]` Prep shared hosting deploy configuration
